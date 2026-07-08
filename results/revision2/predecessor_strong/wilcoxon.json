@@ -94,5 +94,22 @@
       "p_value_holm": 2.551621013385483e-05,
       "n_pairs": 30
     }
+  },
+  "oos_c_primary_integrated_vs_predstrong": {
+    "rolling_oos": {
+      "n": 20,
+      "mean_diff_pp": 0.569,
+      "wilcoxon_p": 0.2943
+    },
+    "static_oos": {
+      "n": 30,
+      "mean_diff_pp": 0.016,
+      "wilcoxon_p": 0.1617
+    },
+    "table4": {
+      "n": 30,
+      "mean_diff_pp": 0.658,
+      "wilcoxon_p": 0.0606
+    }
   }
 }
