@@ -1,0 +1,35 @@
+experiment_name: "exp2_benchmark"
+base_seed: 42
+num_replications: 30
+mip_gap: 0.0001
+time_limit: 300
+output_dir: "results/raw/exp2_benchmark"
+saa_scenarios: 50
+cc_alpha: 0.80
+
+# Tables 4-5: Rolling-horizon model comparison
+# I=30, J=20, T=30 min, 4 clusters
+
+instance:
+  num_riders: 30
+  num_drivers: 20
+  time_horizon: 30.1
+  opt_interval: 1.0
+  rider_arrival_rate: 30
+  driver_arrival_rate: 20
+  match_area: [3.0, 3.0]
+  order_area: [15.0, 15.0]
+  min_trip_distance: 3.0
+  max_trip_distance: 15.0
+  patience_range: [1.0, 10.0]
+  discount_factor: 0.85
+  cluster_count: 4
+  driver_distribution: "uniform"
+  avg_travel_speed: 4.13
+
+model_types:
+  - "Integrated"
+  - "OnlyHail"
+  - "Greedy"
+  - "SAA"
+  - "CC"

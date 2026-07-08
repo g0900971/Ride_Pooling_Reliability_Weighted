@@ -1,0 +1,26 @@
+{
+  "python_version": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "numpy_version": "2.4.2",
+  "discount_theta": 0.85,
+  "oos_scenarios": 1000,
+  "quality_seeds": 20,
+  "scalability_seeds": null,
+  "base_seed": 42,
+  "time_limit": 300.0,
+  "mip_gap": 0.0001,
+  "quality_num_riders": [
+    30,
+    50
+  ],
+  "scalability_num_riders": [
+    50,
+    100,
+    200,
+    400,
+    800
+  ],
+  "rtv_reference": "Alonso-Mora, Samaranayake, Wallar, Frazzoli, Rus (2017), PNAS 114(3):462-467",
+  "rtv_adaptations": "capacity 2 (size-1 + size-2 trips only); pickup-time patience feasibility only (no in-vehicle detour bound); both pickup orderings checked at deterministic E[V]; benefit = full fare solo, theta*(r_a+r_b) pooled; set-packing assignment ILP (<=1 trip/veh, <=1 trip/rider, unassigned allowed); no rebalancing; static single epoch. OOS re-evaluation over 1000 empirical-CDF speed draws.",
+  "gurobi_version": "13.0.1"
+}

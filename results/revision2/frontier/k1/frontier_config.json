@@ -1,0 +1,45 @@
+{
+  "python_version": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "numpy_version": "2.4.2",
+  "timestamp": "2026-07-06 17:28:59",
+  "gurobi_version": "13.0.1",
+  "config": {
+    "density_multipliers": [
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "patience_ranges": [
+      [
+        1.0,
+        3.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        1.0,
+        10.0
+      ]
+    ],
+    "model_types": [
+      "OnlyHail",
+      "Integrated",
+      "Greedy",
+      "GreedyFeasible"
+    ],
+    "num_seeds": 20,
+    "base_seed": 42,
+    "base_rider_rate": 150.0,
+    "base_driver_rate": 100.0,
+    "cluster_count": 1,
+    "mip_gap": 0.0001,
+    "time_limit": 120.0,
+    "output_dir": "results/revision2/frontier/k1"
+  },
+  "total_runtime_seconds": 536.1714622990003,
+  "num_runs": 960
+}

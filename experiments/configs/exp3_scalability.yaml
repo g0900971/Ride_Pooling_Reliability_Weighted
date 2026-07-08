@@ -1,0 +1,32 @@
+experiment_name: "exp3_scalability"
+base_seed: 42
+num_replications: 30
+mip_gap: 0.0001
+time_limit: 600
+output_dir: "results/raw/exp3_scalability"
+saa_scenarios: 50
+cc_alpha: 0.80
+
+# Scalability study: N = 50, 100, 200, 500
+# Modify num_riders/num_drivers/cluster_count per run
+
+instance:
+  num_riders: 100
+  num_drivers: 70
+  time_horizon: 1.0
+  opt_interval: 1.0
+  rider_arrival_rate: 100
+  driver_arrival_rate: 70
+  match_area: [3.0, 3.0]
+  order_area: [15.0, 15.0]
+  min_trip_distance: 3.0
+  max_trip_distance: 15.0
+  patience_range: [1.0, 10.0]
+  discount_factor: 0.85
+  cluster_count: 6
+  driver_distribution: "uniform"
+  avg_travel_speed: 4.13
+
+model_types:
+  - "Integrated"
+  - "SAA"

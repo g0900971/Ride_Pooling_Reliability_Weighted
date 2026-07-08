@@ -1,0 +1,32 @@
+experiment_name: "exp1_clustering"
+base_seed: 42
+num_replications: 30
+mip_gap: 0.0001
+time_limit: 300
+output_dir: "results/raw/exp1_clustering"
+saa_scenarios: 50
+cc_alpha: 0.80
+
+# Table 3: Order batching experiment
+# Run for each (num_riders, num_drivers, cluster_count) combination
+# This config is for N=30, M=20, cluster=4 (modify for each run)
+
+instance:
+  num_riders: 30
+  num_drivers: 20
+  time_horizon: 1.0
+  opt_interval: 1.0
+  rider_arrival_rate: 30
+  driver_arrival_rate: 20
+  match_area: [3.0, 3.0]
+  order_area: [15.0, 15.0]
+  min_trip_distance: 3.0
+  max_trip_distance: 15.0
+  patience_range: [1.0, 10.0]
+  discount_factor: 0.85
+  cluster_count: 4
+  driver_distribution: "uniform"
+  avg_travel_speed: 4.13
+
+model_types:
+  - "Integrated"

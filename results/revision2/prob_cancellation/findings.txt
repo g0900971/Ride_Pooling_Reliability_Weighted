@@ -1,0 +1,72 @@
+========================================================================================
+PROBABILISTIC CANCELLATION ROBUSTNESS CHECK (EJOR revision, R1 + R2)
+========================================================================================
+
+Config: N=150, M=100, K=4, T=30.1, patience=[1.0,10.0], seeds=20, cancel-draws/run=200
+Models plan against the hard threshold; only realized outcomes use the probabilistic law.
+
+----------------------------------------------------------------------------------------
+FULFILLMENT RATE  (mean over seeds; higher is better)
+----------------------------------------------------------------------------------------
+Model                     hard logistic_s0.5   logistic_s1   logistic_s2
+Integrated              56.3%         55.1%         53.5%         50.0%
+Hailing                 52.1%         50.8%         49.0%         45.4%
+Greedy                  51.4%         51.5%         51.0%         49.9%
+GreedyFeasible          62.3%         60.6%         58.1%         52.9%
+
+----------------------------------------------------------------------------------------
+CANCELLATION RATE (mean over seeds; lower is better)
+----------------------------------------------------------------------------------------
+Model                     hard logistic_s0.5   logistic_s1   logistic_s2
+Integrated              26.0%         27.7%         29.8%         34.5%
+Hailing                 21.1%         23.2%         25.9%         31.4%
+Greedy                  45.2%         45.2%         45.6%         46.9%
+GreedyFeasible           8.1%         10.5%         14.3%         21.8%
+
+----------------------------------------------------------------------------------------
+REVENUE RATE      (mean over seeds; higher is better)
+----------------------------------------------------------------------------------------
+Model                     hard logistic_s0.5   logistic_s1   logistic_s2
+Integrated              56.9%         55.6%         54.1%         50.5%
+Hailing                 53.1%         51.8%         50.0%         46.2%
+Greedy                  51.7%         51.8%         51.3%         50.0%
+GreedyFeasible          62.5%         60.8%         58.3%         53.1%
+
+----------------------------------------------------------------------------------------
+MODEL RANKING BY FULFILLMENT (best -> worst)
+----------------------------------------------------------------------------------------
+  hard          : GreedyFeasible > Integrated > Hailing > Greedy
+  logistic_s0.5 : GreedyFeasible > Integrated > Greedy > Hailing
+  logistic_s1   : GreedyFeasible > Integrated > Greedy > Hailing
+  logistic_s2   : GreedyFeasible > Integrated > Greedy > Hailing
+
+MODEL RANKING BY (LOW) CANCELLATION (best -> worst)
+  hard          : GreedyFeasible > Hailing > Integrated > Greedy
+  logistic_s0.5 : GreedyFeasible > Hailing > Integrated > Greedy
+  logistic_s1   : GreedyFeasible > Hailing > Integrated > Greedy
+  logistic_s2   : GreedyFeasible > Hailing > Integrated > Greedy
+
+----------------------------------------------------------------------------------------
+HEADLINE GAP SURVIVAL (percentage points)
+----------------------------------------------------------------------------------------
+Law              Integ-Hail full    Greedy-GF canc   Greedy-Integ canc
+hard                        4.2p             37.2p               19.2p
+logistic_s0.5               4.3p             34.7p               17.4p
+logistic_s1                 4.5p             31.4p               15.9p
+logistic_s2                 4.6p             25.0p               12.4p
+
+========================================================================================
+VERDICT
+========================================================================================
+[~ ] Fulfillment ranking changes under logistic_s0.5: only Hailing, Greedy swap position(s).
+[~ ] Fulfillment ranking changes under logistic_s1: only Hailing, Greedy swap position(s).
+[~ ] Fulfillment ranking changes under logistic_s2: only Hailing, Greedy swap position(s).
+[OK] Fulfillment LEADER unchanged under every law (GreedyFeasible).
+[OK] Fulfillment TOP-2 set unchanged under every law (GreedyFeasible & Integrated).
+[OK] Cancellation ranking IDENTICAL across all smoothing levels.
+[OK] Reliability gaps keep their sign: GreedyFeasible and Integrated retain lower cancellation than Greedy under every law.
+
+NOTE on Figure 1(c): no raw data underlying total_order_cancellations.pdf was found in data/ (directory empty; only the rendered PDF/EPS exist). A distance-calibrated law (2c) is therefore SKIPPED. The logistic-in-pickup-time laws already encode the Figure-1(c) mechanism, since pickup time is proportional to pickup distance at fixed speed, so cancellation probability rises monotonically with pickup distance.
+========================================================================================
+
+Total runtime: 18.7s

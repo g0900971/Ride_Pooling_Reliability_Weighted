@@ -1,0 +1,21 @@
+{
+  "num_riders": 150,
+  "num_drivers": 100,
+  "cluster_count": 4,
+  "num_replications": 15,
+  "num_oos_scenarios": 1000,
+  "base_seed": 42,
+  "mip_gap": 0.0001,
+  "time_limit": 120.0,
+  "saa_scenarios": 50,
+  "cc_alpha": 0.8,
+  "dro_epsilon": 0.1,
+  "model_types": [
+    "Predecessor",
+    "Integrated",
+    "Greedy",
+    "OnlyHail"
+  ],
+  "output_dir": "results/revision2/predecessor_benchmark/oos",
+  "total_runtime_seconds": 429.26865043900034
+}

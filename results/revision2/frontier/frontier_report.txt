@@ -1,0 +1,158 @@
+======================================================================================================================
+COVERAGE-RELIABILITY FRONTIER (mean over seeds)
+======================================================================================================================
+----------------------------------------------------------------------------------------------------------------------
+    pat  dens           model     N   D/S   match   fulfil   m-ful  cancel     rev   pool pool-ful pu-dist  detour    time
+----------------------------------------------------------------------------------------------------------------------
+  [1,3]  0.5x         Hailing    77  0.78   77.8%    32.5%   41.7%   58.3%   33.1%   0.0%     0.0%    0.58    0.00   0.16s
+  [1,3]  0.5x      Integrated    77  0.78   78.0%    32.5%   41.7%   58.3%   33.1%   0.3%     5.0%    0.58    0.02   0.08s
+  [1,3]  0.5x          Greedy    77  0.78   98.2%    32.0%   32.5%   67.5%   32.2%   6.5%    15.2%    0.75    0.43   0.02s
+  [1,3]  0.5x  GreedyFeasible    77  0.78   39.9%    34.6%   86.9%   13.1%   35.2%   0.7%     7.5%    0.28    0.01   0.02s
+  [1,3]    1x         Hailing   151  1.53   61.8%    20.3%   32.7%   67.3%   20.3%   0.0%     0.0%    0.70    0.00   0.12s
+  [1,3]    1x      Integrated   151  1.53   62.9%    20.5%   32.5%   67.5%   20.6%   2.3%     9.9%    0.71    0.38   0.15s
+  [1,3]    1x          Greedy   151  1.53   88.4%    18.3%   20.6%   79.4%   18.5%  50.1%    15.6%    1.19    0.49   0.02s
+  [1,3]    1x  GreedyFeasible   151  1.53   36.1%    31.8%   88.2%   11.8%   31.9%   2.4%    53.8%    0.29   -0.01   0.02s
+  [1,3]  1.5x         Hailing   226  2.29   43.6%    16.8%   38.8%   61.2%   17.0%   0.0%     0.0%    0.70    0.00   0.15s
+  [1,3]  1.5x      Integrated   226  2.29   46.7%    17.0%   36.8%   63.2%   17.2%   6.6%    10.6%    0.73    0.41   0.26s
+  [1,3]  1.5x          Greedy   226  2.29   75.5%    14.5%   19.2%   80.8%   14.4%  75.2%    16.9%    1.27    0.48   0.03s
+  [1,3]  1.5x  GreedyFeasible   226  2.29   31.4%    27.4%   87.3%   12.7%   27.5%   2.7%    52.9%    0.29    0.04   0.03s
+  [1,3]    2x         Hailing   299  3.12   31.9%    13.4%   42.2%   57.8%   13.7%   0.0%     0.0%    0.66    0.00   0.12s
+  [1,3]    2x      Integrated   299  3.12   35.6%    13.8%   38.8%   61.2%   14.0%  10.6%    10.3%    0.70    0.37   0.26s
+  [1,3]    2x          Greedy   299  3.12   61.2%    12.1%   19.8%   80.2%   12.2%  82.0%    17.1%    1.16    0.57   0.02s
+  [1,3]    2x  GreedyFeasible   299  3.12   26.3%    22.9%   87.2%   12.8%   22.8%   5.0%    71.7%    0.28    0.03   0.02s
+----------------------------------------------------------------------------------------------------------------------
+    pat  dens           model     N   D/S   match   fulfil   m-ful  cancel     rev   pool pool-ful pu-dist  detour    time
+----------------------------------------------------------------------------------------------------------------------
+  [1,5]  0.5x         Hailing    77  0.78   84.1%    49.3%   58.4%   41.6%   50.3%   0.0%     0.0%    0.63    0.00   0.09s
+  [1,5]  0.5x      Integrated    77  0.78   84.3%    49.2%   58.2%   41.8%   50.2%   0.3%     2.5%    0.63    0.12   0.10s
+  [1,5]  0.5x          Greedy    77  0.78   98.8%    47.4%   48.0%   52.0%   48.1%   7.3%    25.3%    0.77    0.45   0.02s
+  [1,5]  0.5x  GreedyFeasible    77  0.78   57.4%    51.6%   90.0%   10.0%   52.2%   1.1%    18.8%    0.38    0.02   0.02s
+  [1,5]    1x         Hailing   151  1.53   64.2%    34.7%   53.9%   46.1%   35.2%   0.0%     0.0%    0.82    0.00   0.14s
+  [1,5]    1x      Integrated   151  1.53   68.1%    35.1%   51.3%   48.7%   35.6%   6.3%    21.2%    0.84    0.48   0.21s
+  [1,5]    1x          Greedy   151  1.53   91.4%    31.7%   34.6%   65.4%   32.0%  53.7%    26.7%    1.22    0.54   0.02s
+  [1,5]    1x  GreedyFeasible   151  1.53   51.2%    45.9%   89.6%   10.4%   46.1%   5.6%    93.3%    0.41    0.02   0.02s
+  [1,5]  1.5x         Hailing   226  2.29   44.3%    25.4%   57.5%   42.5%   26.0%   0.0%     0.0%    0.76    0.00   0.21s
+  [1,5]  1.5x      Integrated   226  2.29   51.2%    26.6%   51.9%   48.1%   26.9%  14.1%    23.1%    0.85    0.45   0.49s
+  [1,5]  1.5x          Greedy   226  2.29   78.7%    24.2%   30.8%   69.2%   24.1%  78.6%    27.2%    1.23    0.50   0.04s
+  [1,5]  1.5x  GreedyFeasible   226  2.29   42.0%    37.7%   89.8%   10.2%   37.7%  12.9%    86.2%    0.40    0.06   0.04s
+  [1,5]    2x         Hailing   299  3.12   32.1%    21.5%   66.9%   33.1%   22.2%   0.0%     0.0%    0.68    0.00   0.14s
+  [1,5]    2x      Integrated   299  3.12   41.2%    23.2%   56.3%   43.7%   23.5%  22.0%    25.9%    0.81    0.41   0.49s
+  [1,5]    2x          Greedy   299  3.12   62.9%    21.5%   34.2%   65.8%   21.5%  83.0%    30.0%    1.05    0.55   0.03s
+  [1,5]    2x  GreedyFeasible   299  3.12   33.9%    30.2%   89.1%   10.9%   30.2%  19.2%    85.9%    0.40    0.07   0.03s
+----------------------------------------------------------------------------------------------------------------------
+    pat  dens           model     N   D/S   match   fulfil   m-ful  cancel     rev   pool pool-ful pu-dist  detour    time
+----------------------------------------------------------------------------------------------------------------------
+ [1,10]  0.5x         Hailing    77  0.78   91.3%    70.5%   77.2%   22.8%   71.2%   0.0%     0.0%    0.72    0.00   0.10s
+ [1,10]  0.5x      Integrated    77  0.78   91.7%    70.7%   77.0%   23.0%   71.4%   0.9%    17.9%    0.73    0.32   0.10s
+ [1,10]  0.5x          Greedy    77  0.78   99.2%    68.5%   69.0%   31.0%   69.0%   7.8%    42.1%    0.78    0.46   0.02s
+ [1,10]  0.5x  GreedyFeasible    77  0.78   75.5%    71.3%   94.5%    5.5%   71.7%   3.4%    53.8%    0.52    0.13   0.02s
+ [1,10]    1x         Hailing   151  1.53   66.2%    52.9%   80.2%   19.8%   54.0%   0.0%     0.0%    0.89    0.00   0.14s
+ [1,10]    1x      Integrated   151  1.53   76.2%    56.1%   73.7%   26.3%   56.7%  14.4%    49.8%    0.98    0.50   0.29s
+ [1,10]    1x          Greedy   151  1.53   93.8%    51.4%   54.7%   45.3%   51.5%  56.1%    45.9%    1.22    0.55   0.02s
+ [1,10]    1x  GreedyFeasible   151  1.53   67.7%    61.4%   90.6%    9.4%   61.6%  21.4%    84.1%    0.63    0.16   0.02s
+ [1,10]  1.5x         Hailing   226  2.29   44.4%    40.4%   91.1%    8.9%   42.6%   0.0%     0.0%    0.78    0.00   0.14s
+ [1,10]  1.5x      Integrated   226  2.29   63.0%    47.9%   76.4%   23.6%   48.9%  30.0%    58.4%    1.01    0.50   0.46s
+ [1,10]  1.5x          Greedy   226  2.29   81.9%    43.7%   53.6%   46.4%   43.6%  80.4%    50.2%    1.16    0.48   0.03s
+ [1,10]  1.5x  GreedyFeasible   226  2.29   57.2%    51.5%   90.0%   10.0%   51.6%  40.9%    88.2%    0.66    0.20   0.03s
+ [1,10]    2x         Hailing   299  3.12   32.2%    30.9%   96.1%    3.9%   33.9%   0.0%     0.0%    0.68    0.00   0.18s
+ [1,10]    2x      Integrated   299  3.12   53.1%    43.2%   81.3%   18.7%   44.7%  39.4%    63.5%    0.94    0.50   0.76s
+ [1,10]    2x          Greedy   299  3.12   63.8%    39.4%   61.8%   38.2%   39.4%  83.0%    58.3%    0.86    0.46   0.06s
+ [1,10]    2x  GreedyFeasible   299  3.12   48.3%    43.7%   90.4%    9.6%   43.9%  53.1%    89.1%    0.65    0.21   0.06s
+======================================================================================================================
+
+Total runtime: 121.2s over 960 runs
+
+
+==============================================================================================
+FRONTIER FINDINGS  (Table-4-anchored: rider rate = 150 x mult, driver rate = 100 fixed, K=4, 20 seeds)
+==============================================================================================
+
+VERIFICATION of the 1.0x / [1,10] cell against Table 4 (20 seeds):
+  Hailing    p=52.9%            (Table 4: 52.2%)
+  Integrated p=56.1% c=26.3%    (Table 4: 55.0% / 27.7%)
+  Greedy     p=51.4% c=45.3%    (Table 4: 50.5% / 46.4%)
+  GreedyFeas p=61.4% c= 9.4%    (Table 4: 61.4% /  9.4%)   -> reproduced within ~1pp.
+
+COVERAGE vs RELIABILITY (mechanism). Integrated maximises revenue x on-time-prob
+=> HIGH match rate (coverage) but accepts risky, longer pickups => MODERATE
+reliability. GreedyFeasible screens to nearby feasible pairs => LOW coverage,
+short (~0.3-0.6km) reliable pickups => HIGH reliability (85-90% of matches on time).
+
+THREE REGIONS (net fulfillment; Integrated - GreedyFeasible in parentheses):
+  (A) SPARSE (0.5x, supply>=demand): all four models converge (<=2.4pp spread);
+      pooling irrelevant (Integrated pool <1%). At [1,10] all ~70-71%.
+      Integrated-GF gap: [1,3] -2.1, [1,5] -2.4, [1,10] -0.6.
+  (B) MODERATE density (1x-1.5x) x TIGHT/MODERATE patience ([1,3],[1,5]):
+      GreedyFeasible clearly WINS net fulfillment (Int-GF = -10 to -11pp) AND
+      reliability. Tight patience makes pooling largely infeasible, so Integrated
+      ~= Hailing; both make long-pickup matches that cancel. <- Reviewer-2 region.
+  (C) DENSE (2x) x LOOSE patience ([1,10]): CROSSOVER. Integrated TIES
+      GreedyFeasible on fulfillment (43.2% vs 43.7%, gap -0.5pp) while beating
+      Hailing by +12.3pp via heavy pooling (39% of matches), holding cancellation
+      at 18.7% vs plain Greedy's 38.2%. <- Reviewer-3 region: the optimisation
+      identifies valuable pooling opportunities while controlling cancellations.
+
+VALUE OF THE POOLING LAYER (Integrated - Hailing fulfillment), monotone in BOTH axes:
+  [1,3] : +0.1 +0.3 +0.3 +0.4       (tight patience => pooling ~worthless)
+  [1,5] : -0.1 +0.4 +1.2 +1.7
+  [1,10]: +0.2 +3.2 +7.6 +12.3      (dense + patient => pooling decisive)
+
+RELIABILITY axis (Integrated - GreedyFeasible cancellation, always positive =>
+GF more reliable everywhere):
+  [1,3] : +45.3 +55.8 +50.5 +48.4
+  [1,5] : +31.7 +38.3 +38.0 +32.8
+  [1,10]: +17.5 +16.9 +13.6  +9.1   (gap shrinks as density rises under loose patience)
+
+TAKEAWAY: No blanket dominance. The Integrated optimisation buys COVERAGE and is
+competitive with (region A) or ties (region C) the strong feasibility-aware greedy
+ONLY when density is high and patience loose - exactly where pooling is both
+feasible and necessary. In tight-patience / moderate-density rolling operation
+(region B) the conservative greedy's reliability converts to higher realised
+fulfillment. Even where fulfillment ties, GreedyFeasible keeps 2-3x lower
+cancellation, so the platform's cancellation-risk tolerance is the final tiebreaker.
+Method choice follows density, patience, and cancellation tolerance.
+
+
+==============================================================================================
+DIAGNOSIS: Hailing vs Integrated cancellation at [1,10] under rising density
+==============================================================================================
+
+FLAGGED PREMISE (from coordinator): "Hailing's cancellation rate explodes from 19.8%
+(1.0x) to 91.1% (1.5x) and 96.1% (2.0x)."  --> NOT A BUG, AND NOT WHAT HAPPENS.
+The 91.1% / 96.1% figures are the MATCHED-FULFILLMENT column (m-ful), i.e. the
+COMPLEMENT of cancellation, read one column to the left of 'cancel'. The identity
+m-ful + cancel = 1.000 holds exactly in every aggregated row (verified), so there is
+no denominator or patience-decay double-counting bug.
+
+TRUE numbers (patience [1,10], cancellation_rate_mean):
+  Hailing    : 22.8%  19.8%   8.9%   3.9%   (0.5x -> 2.0x)  -- FALLS with density
+  Integrated : 23.0%  26.3%  23.6%  18.7%                    -- higher, mildly falls
+Hailing's cancellation DECREASES as density rises; Integrated's stays higher because
+Stage-2 pooling trades reliability for coverage.
+
+INSTRUMENTED EVIDENCE (2.0x [1,10], 6 seeds; remaining patience = tau - waiting):
+  (a) Remaining patience AT MATCH: Hailing mean 6.0 min (median 6.0, p10 3.1);
+      Integrated mean 6.0 min (p10 2.6). Riders are matched with HEALTHY remaining
+      patience -- NOT near-zero. Early-2/3 vs last-1/3 remaining patience is flat
+      (6.1 vs 5.8), so there is no late-epoch pile-up of impatient carry-overs.
+  (b) Fraction of matches in the last third of the horizon: 35.1% (Hailing) /
+      34.7% (Integrated) -- matches are spread uniformly across the horizon.
+  (c) Stage-1 does NOT match near-zero-on-time pairs: expected-pickup-vs-remaining-
+      patience slack averages +3.31 min (Hailing) / +2.20 min (Integrated); only
+      3.1% (Hailing) / 17.3% (Integrated) of matches have negative slack -- exactly
+      matching the realised cancellation rates.
+
+MECHANISM (for the paper): Under fixed supply, as demand density rises the ~100
+ride-hailing vehicles become the binding constraint, and each scarce vehicle faces
+many candidate riders per epoch. Because Stage 1 maximises expected on-time revenue
+(sum r_i * phi_ij * x_ij), it becomes increasingly SELECTIVE, assigning each vehicle
+to a nearby rider with high on-time probability; average pickup slack stays large and
+the hailing cancellation rate therefore FALLS with density (to ~4% at 2x) even though
+overall fulfilment drops, because roughly two-thirds of riders now expire unmatched
+rather than being served late. The Integrated model relieves this supply bottleneck
+with Stage-2 pooling, serving ~65% more riders (match rate 53% vs 32% at 2x); but the
+additional pooled riders are reached via detours with tighter pickup slack (mean +2.2
+vs +3.3 min), so their on-time rate is lower (pooled fulfilment 63.5%) and Integrated's
+overall cancellation sits above hailing-only. This is the coverage-reliability trade-off
+in microcosm: hailing-only buys reliability by serving few riders very safely, while
+the optimisation buys coverage by accepting somewhat riskier pooled pickups.

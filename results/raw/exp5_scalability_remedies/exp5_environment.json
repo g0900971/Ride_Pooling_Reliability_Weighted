@@ -1,0 +1,47 @@
+{
+  "experiment": "exp5_scalability_remedies",
+  "python_version": "3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:28:48) [GCC 14.3.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "numpy_version": "2.4.2",
+  "num_reps": 10,
+  "base_seed": 42,
+  "total_wall_time_sec": 4831.141175985336,
+  "configurations": [
+    {
+      "label": "baseline_K12_TL300",
+      "N": 500,
+      "M": 350,
+      "K": 12,
+      "time_limit": 300.0
+    },
+    {
+      "label": "remedy_i_K16_TL300",
+      "N": 500,
+      "M": 350,
+      "K": 16,
+      "time_limit": 300.0
+    },
+    {
+      "label": "remedy_i_K20_TL300",
+      "N": 500,
+      "M": 350,
+      "K": 20,
+      "time_limit": 300.0
+    },
+    {
+      "label": "remedy_ii_K12_TL60",
+      "N": 500,
+      "M": 350,
+      "K": 12,
+      "time_limit": 60.0
+    },
+    {
+      "label": "both_K16_TL60",
+      "N": 500,
+      "M": 350,
+      "K": 16,
+      "time_limit": 60.0
+    }
+  ],
+  "gurobi_version": "(13, 0, 1)"
+}

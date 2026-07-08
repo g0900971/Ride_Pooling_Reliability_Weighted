@@ -1,0 +1,24 @@
+{
+  "num_riders": 50,
+  "num_drivers": 35,
+  "cluster_count": 4,
+  "num_replications": 30,
+  "num_oos_scenarios": 1000,
+  "base_seed": 42,
+  "mip_gap": 0.0001,
+  "time_limit": 120.0,
+  "saa_scenarios": 50,
+  "cc_alpha": 0.8,
+  "dro_epsilon": 0.1,
+  "model_types": [
+    "Integrated",
+    "Deterministic",
+    "OnlyHail",
+    "Greedy",
+    "GreedyFeasible",
+    "SAA",
+    "Predecessor"
+  ],
+  "output_dir": "results/revision2/predecessor_benchmark/table_ec9_oos",
+  "total_runtime_seconds": 57.372886977000235
+}

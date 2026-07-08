@@ -1,0 +1,27 @@
+{
+  "num_riders": 150,
+  "num_drivers": 100,
+  "cluster_count": 1,
+  "time_horizon": 30.1,
+  "opt_interval": 1.0,
+  "patience_low": 1.0,
+  "patience_high": 10.0,
+  "num_seeds": 20,
+  "base_seed": 42,
+  "num_scenarios": 200,
+  "smoothing_levels": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "model_types": [
+    "Integrated",
+    "OnlyHail",
+    "Greedy",
+    "GreedyFeasible",
+    "Predecessor"
+  ],
+  "mip_gap": 0.0001,
+  "time_limit": 300.0,
+  "output_dir": "results/revision2/prob_cancellation/rolling_oos_predecessor"
+}

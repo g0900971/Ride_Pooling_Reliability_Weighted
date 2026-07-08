@@ -1,0 +1,114 @@
+{
+  "python_version": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "numpy_version": "2.4.2",
+  "base_seed": 42,
+  "num_replications": 30,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+  ],
+  "variants": [
+    "Integrated_K1",
+    "Integrated_K4",
+    "SAA_K1",
+    "Predecessor_K1",
+    "Predecessor_K4"
+  ],
+  "config": "N=150 M=100 patience[1,10] uniform T=30.1 dt=1.0",
+  "integrated_k4_reproduction": "PASS (p=55.03, c=27.68)",
+  "predecessor_k1_validation": "PASS",
+  "wilcoxon_integrated_k1_vs_predecessor_k1": {
+    "p": {
+      "mean_a": 0.5910193406133498,
+      "mean_b": 0.5922343881531998,
+      "median_diff": 0.0,
+      "wilcoxon_stat": 146.0,
+      "p_value": 0.9090113066460508,
+      "n_pairs": 30
+    },
+    "c": {
+      "mean_a": 0.25541040485096267,
+      "mean_b": 0.19058876189420426,
+      "median_diff": 0.06924933472578493,
+      "wilcoxon_stat": 0.0,
+      "p_value": 1.862645149230957e-09,
+      "n_pairs": 30
+    },
+    "q": {
+      "mean_a": 0.1715705413227714,
+      "mean_b": 0.09595640875126878,
+      "median_diff": 0.07026368325852482,
+      "wilcoxon_stat": 0.0,
+      "p_value": 1.862645149230957e-09,
+      "n_pairs": 30
+    }
+  },
+  "epoch_solve_time_ms": {
+    "Integrated_K1": {
+      "n_epochs": 879,
+      "mean_ms": 28.5440272104277,
+      "median_ms": 12.07910199991602,
+      "p95_ms": 126.00382379932853,
+      "max_ms": 840.7737239995186
+    },
+    "Integrated_K4": {
+      "n_epochs": 882,
+      "mean_ms": 14.976848489812857,
+      "median_ms": 10.649997499967867,
+      "p95_ms": 34.397834500396115,
+      "max_ms": 659.4147060004616
+    },
+    "SAA_K1": {
+      "n_epochs": 881,
+      "mean_ms": 33.245588489235395,
+      "median_ms": 14.48527100001229,
+      "p95_ms": 138.1623360011872,
+      "max_ms": 853.4535540002253
+    },
+    "Predecessor_K1": {
+      "n_epochs": 878,
+      "mean_ms": 4.332239273343038,
+      "median_ms": 3.935028999876522,
+      "p95_ms": 7.605172249714086,
+      "max_ms": 27.596550999078318
+    },
+    "Predecessor_K4": {
+      "n_epochs": 878,
+      "mean_ms": 6.591064542161324,
+      "median_ms": 5.828010500408709,
+      "p95_ms": 11.940265099383396,
+      "max_ms": 83.51129500078969
+    }
+  },
+  "total_runtime_seconds": 82.27837450700099,
+  "gurobi_version": "13.0.1"
+}

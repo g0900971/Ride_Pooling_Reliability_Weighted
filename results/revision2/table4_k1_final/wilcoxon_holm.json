@@ -1,0 +1,78 @@
+{
+  "p": {
+    "OnlyHail": {
+      "median_diff_integrated_minus_other": 0.0380986937590711,
+      "wilcoxon_stat": 21.0,
+      "p_value_raw": 3.407059897798009e-05,
+      "p_value_holm": 0.00013628239591192035
+    },
+    "Greedy": {
+      "median_diff_integrated_minus_other": -0.013072453861927569,
+      "wilcoxon_stat": 118.0,
+      "p_value_raw": 0.05292026639750943,
+      "p_value_holm": 0.15876079919252828
+    },
+    "GreedyFeasible": {
+      "median_diff_integrated_minus_other": -0.057538224051749465,
+      "wilcoxon_stat": 3.0,
+      "p_value_raw": 3.5149630812742274e-06,
+      "p_value_holm": 1.757481540637114e-05
+    },
+    "SAA": {
+      "median_diff_integrated_minus_other": 0.0,
+      "wilcoxon_stat": 101.5,
+      "p_value_raw": 0.6265107462314101,
+      "p_value_holm": 1.0
+    },
+    "Deterministic": {
+      "median_diff_integrated_minus_other": -0.1092264678471575,
+      "wilcoxon_stat": 0.0,
+      "p_value_raw": 1.862645149230957e-09,
+      "p_value_holm": 1.1175870895385742e-08
+    },
+    "Predecessor": {
+      "median_diff_integrated_minus_other": 0.0,
+      "wilcoxon_stat": 146.0,
+      "p_value_raw": 0.9090113066460508,
+      "p_value_holm": 1.0
+    }
+  },
+  "c": {
+    "OnlyHail": {
+      "median_diff_integrated_minus_other": 0.08829096045197743,
+      "wilcoxon_stat": 0.0,
+      "p_value_raw": 1.862645149230957e-09,
+      "p_value_holm": 1.1175870895385742e-08
+    },
+    "Greedy": {
+      "median_diff_integrated_minus_other": -0.130489515979508,
+      "wilcoxon_stat": 0.0,
+      "p_value_raw": 1.862645149230957e-09,
+      "p_value_holm": 1.1175870895385742e-08
+    },
+    "GreedyFeasible": {
+      "median_diff_integrated_minus_other": 0.17465152705645637,
+      "wilcoxon_stat": 0.0,
+      "p_value_raw": 1.862645149230957e-09,
+      "p_value_holm": 1.1175870895385742e-08
+    },
+    "SAA": {
+      "median_diff_integrated_minus_other": 0.0,
+      "wilcoxon_stat": 160.0,
+      "p_value_raw": 0.94636892512424,
+      "p_value_holm": 0.94636892512424
+    },
+    "Deterministic": {
+      "median_diff_integrated_minus_other": 0.25628531073446326,
+      "wilcoxon_stat": 0.0,
+      "p_value_raw": 1.732216233144114e-06,
+      "p_value_holm": 3.464432466288228e-06
+    },
+    "Predecessor": {
+      "median_diff_integrated_minus_other": 0.06924933472578493,
+      "wilcoxon_stat": 0.0,
+      "p_value_raw": 1.862645149230957e-09,
+      "p_value_holm": 1.1175870895385742e-08
+    }
+  }
+}

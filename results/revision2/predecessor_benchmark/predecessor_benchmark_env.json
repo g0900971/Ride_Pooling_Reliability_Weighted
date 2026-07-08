@@ -1,0 +1,43 @@
+{
+  "python_version": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "numpy_version": "2.4.2",
+  "num_replications": 10,
+  "base_seed": 42,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "model_types": [
+    "Predecessor",
+    "Integrated",
+    "Greedy",
+    "OnlyHail"
+  ],
+  "num_settings": 12,
+  "settings": [
+    "N150_M120_r1.25_p1-10_uniform",
+    "N150_M120_r1.25_p1-10_uneven",
+    "N150_M120_r1.25_p1-5_uniform",
+    "N150_M120_r1.25_p1-5_uneven",
+    "N150_M100_r1.50_p1-10_uniform",
+    "N150_M100_r1.50_p1-10_uneven",
+    "N150_M100_r1.50_p1-5_uniform",
+    "N150_M100_r1.50_p1-5_uneven",
+    "N150_M75_r2.00_p1-10_uniform",
+    "N150_M75_r2.00_p1-10_uneven",
+    "N150_M75_r2.00_p1-5_uniform",
+    "N150_M75_r2.00_p1-5_uneven"
+  ],
+  "predecessor_definition": "Rong et al. (2024) satisficing one-to-one matching (global probability-weighted bipartite assignment, no clustering, no pooling awareness) followed by a naive distance-greedy pooling add-on accepting a secondary rider iff both primary and secondary pickups are on time under the driver's median (nominal) speed.",
+  "gurobi_version": "13.0.1",
+  "sklearn_version": "1.8.0"
+}

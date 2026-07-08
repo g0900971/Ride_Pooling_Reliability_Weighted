@@ -1,0 +1,35 @@
+{
+  "setting": "Table EC.9 OOS: N=50, M=35, K per row, 30 reps, 1000 MC speed draws, base_seed=42",
+  "metric_units": "percent",
+  "rows": {
+    "Integrated_K1": {
+      "IS_p": 91.6,
+      "IS_c": 4.31,
+      "OOS_p": 90.88,
+      "OOS_c": 5.07,
+      "delta_c": 0.76,
+      "matched": 47.9,
+      "pooled": 12.9
+    },
+    "Integrated_K4": {
+      "IS_p": 86.0,
+      "IS_c": 3.84,
+      "OOS_p": 84.94,
+      "OOS_c": 5.05,
+      "delta_c": 1.21,
+      "matched": 44.7,
+      "pooled": 9.7,
+      "note": "from table_ec9_oos run"
+    },
+    "Predecessor_K1": {
+      "IS_p": 86.6,
+      "IS_c": 0.62,
+      "OOS_p": 84.35,
+      "OOS_c": 3.2,
+      "delta_c": 2.58,
+      "matched": 43.6,
+      "pooled": 8.6
+    }
+  },
+  "verdict": "With clustering removed (K=1), Integrated OOS fulfillment 90.88% decisively beats the naive predecessor 84.35% (+6.53pp) and is 3x better calibrated (delta_c +0.76 vs +2.58pp). The predecessor apparent in-sample parity does not survive out-of-sample stochastic evaluation."
+}

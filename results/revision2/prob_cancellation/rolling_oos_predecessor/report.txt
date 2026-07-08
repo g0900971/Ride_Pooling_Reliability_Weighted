@@ -1,0 +1,53 @@
+============================================================================================
+ROLLING-HORIZON OOS COMPARISON WITH MODEL_PREDECESSOR (EJOR revision)
+============================================================================================
+
+Config: N=150, M=100, K=1 (headline Table 4 setting), T=30.1, patience=[1.0,10.0], seeds=20, cancel-draws/run=200
+IS = planner's own on_time (nominal speed); OOS = resampled empirical speeds (hard law). Delta_c = OOS_c(hard) - IS_c.
+
+--------------------------------------------------------------------------------------------
+HARD LAW (rolling OOS): in-sample vs out-of-sample
+--------------------------------------------------------------------------------------------
+Model                 IS p      IS c     OOS p     OOS c     Delta_c
+Integrated          60.2%     24.2%     60.0%     24.5%       +0.3p
+Hailing             56.2%     14.7%     54.5%     17.4%       +2.7p
+Greedy              60.9%     37.2%     61.1%     37.0%       -0.3p
+GreedyFeasible      65.4%      8.7%     66.0%      7.8%       -0.9p
+Predecessor         60.6%     17.2%     58.3%     20.4%       +3.2p
+
+--------------------------------------------------------------------------------------------
+OOS CANCELLATION across cancellation laws
+--------------------------------------------------------------------------------------------
+Model                      hard  logistic_s0.5    logistic_s1    logistic_s2
+Integrated               24.5%          26.4%          28.7%          33.5%
+Hailing                  17.4%          19.6%          22.6%          29.0%
+Greedy                   37.0%          37.2%          37.9%          40.2%
+GreedyFeasible            7.8%          10.3%          14.0%          21.7%
+Predecessor              20.4%          22.5%          25.2%          31.0%
+
+OOS FULFILLMENT across cancellation laws
+Model                      hard  logistic_s0.5    logistic_s1    logistic_s2
+Integrated               60.0%          58.5%          56.6%          52.8%
+Hailing                  54.5%          53.1%          51.1%          46.9%
+Greedy                   61.1%          60.9%          60.2%          58.0%
+GreedyFeasible           66.0%          64.3%          61.6%          56.1%
+Predecessor              58.3%          56.8%          54.8%          50.6%
+
+============================================================================================
+INTEGRATED vs PREDECESSOR (paired Wilcoxon signed-rank, hard law)
+============================================================================================
+OOS fulfillment (higher is better):
+    Integrated=0.600  Predecessor=0.583  median(Integ-Pred)=+0.014  W=18.0  p=4.83e-04  (n=20)
+OOS cancellation (lower is better):
+    Integrated=0.245  Predecessor=0.204  median(Integ-Pred)=+0.039  W=1.0  p=3.81e-06  (n=20)
+IS->OOS cancellation gap Delta_c (lower is better):
+    Integrated=0.003  Predecessor=0.032  median(Integ-Pred)=-0.029  W=0.0  p=1.91e-06  (n=20)
+
+--------------------------------------------------------------------------------------------
+VERDICT
+--------------------------------------------------------------------------------------------
+[OK] Integrated has significantly HIGHER OOS fulfillment than Predecessor in the rolling K=1 setting (p=4.83e-04).
+[OK] Integrated has a significantly SMALLER IS->OOS cancellation gap (Delta_c) than Predecessor (p=1.91e-06): it is less over-optimistic once speeds are realized.
+============================================================================================
+
+Total runtime: 18.2s

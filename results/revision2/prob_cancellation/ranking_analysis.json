@@ -1,0 +1,99 @@
+{
+  "fulfillment_ranking": {
+    "hard": [
+      "GreedyFeasible",
+      "Integrated",
+      "Hailing",
+      "Greedy"
+    ],
+    "logistic_s0.5": [
+      "GreedyFeasible",
+      "Integrated",
+      "Greedy",
+      "Hailing"
+    ],
+    "logistic_s1": [
+      "GreedyFeasible",
+      "Integrated",
+      "Greedy",
+      "Hailing"
+    ],
+    "logistic_s2": [
+      "GreedyFeasible",
+      "Integrated",
+      "Greedy",
+      "Hailing"
+    ]
+  },
+  "cancellation_ranking": {
+    "hard": [
+      "GreedyFeasible",
+      "Hailing",
+      "Integrated",
+      "Greedy"
+    ],
+    "logistic_s0.5": [
+      "GreedyFeasible",
+      "Hailing",
+      "Integrated",
+      "Greedy"
+    ],
+    "logistic_s1": [
+      "GreedyFeasible",
+      "Hailing",
+      "Integrated",
+      "Greedy"
+    ],
+    "logistic_s2": [
+      "GreedyFeasible",
+      "Hailing",
+      "Integrated",
+      "Greedy"
+    ]
+  },
+  "headline_gaps": {
+    "hard": {
+      "integrated_vs_hailing_fulfillment": 0.04242440768303313,
+      "greedy_minus_greedyfeasible_cancellation": 0.37185347200589114,
+      "greedy_minus_integrated_cancellation": 0.19229211440345173
+    },
+    "logistic_s0.5": {
+      "integrated_vs_hailing_fulfillment": 0.0427022989367043,
+      "greedy_minus_greedyfeasible_cancellation": 0.3467852822043786,
+      "greedy_minus_integrated_cancellation": 0.17420707676878638
+    },
+    "logistic_s1": {
+      "integrated_vs_hailing_fulfillment": 0.04479822168677716,
+      "greedy_minus_greedyfeasible_cancellation": 0.31385084412232833,
+      "greedy_minus_integrated_cancellation": 0.15852890959587085
+    },
+    "logistic_s2": {
+      "integrated_vs_hailing_fulfillment": 0.045997235619842314,
+      "greedy_minus_greedyfeasible_cancellation": 0.2504459205042583,
+      "greedy_minus_integrated_cancellation": 0.1243156864906878
+    }
+  },
+  "fulfillment_ranking_flips_vs_hard": [
+    "logistic_s0.5",
+    "logistic_s1",
+    "logistic_s2"
+  ],
+  "cancellation_ranking_flips_vs_hard": [],
+  "fulfillment_flip_details": {
+    "logistic_s0.5": [
+      "Hailing",
+      "Greedy"
+    ],
+    "logistic_s1": [
+      "Hailing",
+      "Greedy"
+    ],
+    "logistic_s2": [
+      "Hailing",
+      "Greedy"
+    ]
+  },
+  "cancellation_flip_details": {},
+  "fulfillment_leader_stable": true,
+  "fulfillment_top2_stable": true
+}

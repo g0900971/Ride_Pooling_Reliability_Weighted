@@ -1,0 +1,51 @@
+{
+  "python_version": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "numpy_version": "2.4.2",
+  "base_seed": 42,
+  "mip_gap": 0.0001,
+  "match_area": [
+    3.0,
+    3.0
+  ],
+  "order_area": [
+    15.0,
+    15.0
+  ],
+  "trip_range": [
+    3.0,
+    15.0
+  ],
+  "patience_range": [
+    1.0,
+    10.0
+  ],
+  "discount_factor": 0.85,
+  "k_grid": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10
+  ],
+  "default_k": 4,
+  "run_study": "all",
+  "run_scale": true,
+  "base_scale": {
+    "N": 50,
+    "M": 35,
+    "seeds": 30,
+    "time_limit": 60.0
+  },
+  "large_scale": {
+    "N": 100,
+    "M": 70,
+    "seeds": 15,
+    "time_limit": 30.0
+  },
+  "gurobi_version": "(13, 0, 1)",
+  "scipy_version": "1.17.0"
+}
