@@ -1,0 +1,30 @@
+{
+  "settings_run": [
+    "table4",
+    "rolling_oos",
+    "static_oos"
+  ],
+  "base_seed": 42,
+  "time_limit": 300.0,
+  "smoke": false,
+  "params": {
+    "table4": {
+      "num_seeds": 30,
+      "num_scenarios": 200
+    },
+    "rolling_oos": {
+      "num_seeds": 20,
+      "num_scenarios": 200
+    },
+    "static_oos": {
+      "num_reps": 30,
+      "num_scenarios": 1000
+    }
+  },
+  "models": [
+    "Integrated",
+    "Predecessor",
+    "PredecessorStrong"
+  ],
+  "step_b_strong_rule": "Process unmatched riders in ascending id. For each, among Step-A drivers with an empty second seat, compute phi_ddagger = F_j(tau_i_remaining / d_ddagger) on the primary-first shared route (d_ddagger = d(driver,primary)+d(primary,secondary)); admissible iff phi_ddagger>0; assign to the driver maximising theta*r_i*phi_ddagger (== reward_discounted*phi_ddagger); accept iff that best score>0. NO phi_dagger primary term, NO -r_bar_p netting, NO primary feasibility check. Each driver takes at most one secondary."
+}

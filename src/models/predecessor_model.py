@@ -336,7 +336,7 @@ class PredecessorDispatchModel(BaseDispatchModel):
 
         # --- Step B ---------------------------------------------------------
         t_b = time.perf_counter()
-        self._secondary_assignments = self._run_naive_pooling()
+        self._secondary_assignments = self._pool_unmatched()
         self._step_b_time = time.perf_counter() - t_b
 
         self._solved = True
@@ -356,6 +356,23 @@ class PredecessorDispatchModel(BaseDispatchModel):
         """Remaining patience for a rider at the current match time (minutes)."""
         rider = self._riders[rider_id]
         return rider.patience - (self._match_time - rider.arrival_time)
+
+    def _pool_unmatched(self) -> list[Assignment]:
+        """Step-B pooling hook (overridable).
+
+        The base :class:`PredecessorDispatchModel` implements the *naive*
+        distance-greedy, median-speed feasibility rule.  Subclasses (e.g.
+        :class:`~src.models.predecessor_strong_model.PredecessorStrongDispatchModel`)
+        override this hook to substitute a different Step-B pooling rule while
+        reusing the identical Step-A infrastructure.  This method exists solely
+        so the strong-predecessor benchmark can be defined by a single focused
+        override; the base behaviour is byte-for-byte unchanged.
+
+        Returns:
+            List of POOLING Assignment objects for the successfully pooled
+            secondary riders.
+        """
+        return self._run_naive_pooling()
 
     def _run_naive_pooling(self) -> list[Assignment]:
         """Attach unmatched riders as secondary passengers (see module docstring).

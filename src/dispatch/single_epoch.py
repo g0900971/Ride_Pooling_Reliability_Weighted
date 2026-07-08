@@ -193,6 +193,12 @@ def run_single_epoch(
             speed_dist, match_time, time_limit, mip_gap,
         )
 
+    elif model_type == "PredecessorStrong":
+        all_assignments, total_gap = _run_predecessor_strong(
+            rider_ids, driver_ids, distances, riders, drivers,
+            speed_dist, match_time, time_limit, mip_gap,
+        )
+
     else:
         raise ValueError(f"Unknown model_type: {model_type}")
 
@@ -663,6 +669,49 @@ def _run_predecessor(
     from src.models.predecessor_model import PredecessorDispatchModel
 
     model = PredecessorDispatchModel()
+    model.build(
+        rider_ids=rider_ids,
+        driver_ids=driver_ids,
+        distances=distances,
+        riders=riders,
+        drivers=drivers,
+        speed_dist=speed_dist,
+        match_time=match_time,
+    )
+    feasible = model.solve(time_limit=time_limit, mip_gap=mip_gap)
+    if not feasible:
+        return [], 0.0
+    assignments = model.extract_solution()
+    stats = model.get_solve_stats()
+    return assignments, stats.get("mip_gap", 0.0)
+
+
+def _run_predecessor_strong(
+    rider_ids: list[int],
+    driver_ids: list[int],
+    distances: DistanceMatrices,
+    riders: dict[int, Rider],
+    drivers: dict[int, Driver],
+    speed_dist: SpeedDistribution,
+    match_time: float,
+    time_limit: float,
+    mip_gap: float,
+) -> tuple[list[Assignment], float]:
+    """Run the STRONG predecessor benchmark (probability-weighted pooling, no
+    spillover netting).
+
+    Step A is identical to :func:`_run_predecessor` (global probability-weighted
+    one-to-one matching); Step B applies the same Stage-2 phi machinery to the
+    secondary leg but deliberately omits the primary reliability-spillover
+    pricing.  See :mod:`src.models.predecessor_strong_model` for the precise
+    definition and the experimental rationale.
+
+    Note: the clustering result is intentionally ignored -- like the naive
+    predecessor, this benchmark performs NO order batching by construction.
+    """
+    from src.models.predecessor_strong_model import PredecessorStrongDispatchModel
+
+    model = PredecessorStrongDispatchModel()
     model.build(
         rider_ids=rider_ids,
         driver_ids=driver_ids,

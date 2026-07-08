@@ -1,0 +1,52 @@
+========================================================================================================
+SETTING 1 -- TABLE-4 ROLLING K=1 (N=150,M=100,T=30.1,patience[1,10]) : IN-SAMPLE
+========================================================================================================
+Model               p      p_m        c        r        q   c_prim    c_sec     t(s)
+Integrated     59.10%   74.46%   25.54%   59.57%   17.16%   20.99%   48.54%     0.84
+Predecessor    59.22%   80.94%   19.06%   59.93%    9.60%   20.18%    6.40%     0.07
+PredStrong     54.67%   64.88%   35.12%   55.57%   22.18%   20.35%   86.75%     0.07
+--------------------------------------------------------------------------------------------------------
+OOS (hard-law) cancellation decomposition on the same instances:
+Model           oos_p    oos_c  oos_cPrim   oos_cSec
+Integrated     59.10%   25.53%     22.39%     41.06%
+Predecessor    57.44%   21.52%     21.38%     21.20%
+PredStrong     55.32%   34.34%     21.73%     78.93%
+
+Paired Wilcoxon, Integrated vs PredStrong (Holm across 3 metrics): table4 (IS p,c,q)
+  metric           Integ   PredStr    med(I-P)      p_raw     p_holm   sig  better
+  p               0.5910    0.5467     +0.0423   2.56e-06   5.13e-06   yes  higher
+  c               0.2554    0.3512     -0.0916   2.56e-06   5.13e-06   yes   lower
+  q               0.1716    0.2218     -0.0507   1.86e-09   5.59e-09   yes     n/a
+
+
+========================================================================================================
+SETTING 2 -- ROLLING K=1 OUT-OF-SAMPLE (hard law, 200 draws)
+========================================================================================================
+Model            IS p     IS c    OOS p    OOS c   Delta_c   oos_cP   oos_cS        q
+Integrated     60.23%   24.19%   60.00%   24.49%    +0.29p   21.15%   39.88%   18.06%
+Predecessor    60.61%   17.21%   58.34%   20.36%    +3.15p   20.08%   20.70%   10.56%
+PredStrong     55.28%   34.51%   55.90%   33.77%    -0.74p   20.58%   78.06%   22.92%
+
+Paired Wilcoxon, Integrated vs PredStrong (Holm across 3 metrics): rolling_oos (OOS p,c,q)
+  metric           Integ   PredStr    med(I-P)      p_raw     p_holm   sig  better
+  oos_p           0.6000    0.5590     +0.0467   1.91e-06   5.72e-06   yes  higher
+  oos_c           0.2449    0.3377     -0.0994   1.91e-06   5.72e-06   yes   lower
+  q               0.1806    0.2292     -0.0475   1.91e-06   5.72e-06   yes     n/a
+
+
+========================================================================================================
+SETTING 3 -- STATIC EC.9 OOS (N=50,M=35,K=1, 1000 draws)
+========================================================================================================
+Model            IS p     IS c    OOS p    OOS c   Delta_c   oos_cP   oos_cS        q
+Integrated     91.60%    4.31%   90.88%    5.07%    +0.76p    1.55%   14.67%   26.83%
+Predecessor    86.60%    0.62%   84.35%    3.20%    +2.58p    1.55%   10.26%   19.53%
+PredStrong     86.27%   12.73%   86.27%   12.73%    -0.00p    1.53%   39.74%   29.18%
+
+Paired Wilcoxon, Integrated vs PredStrong (Holm across 3 metrics): static_oos (OOS p,c,q)
+  metric           Integ   PredStr    med(I-P)      p_raw     p_holm   sig  better
+  oos_p           0.9088    0.8627     +0.0464   3.73e-09   7.45e-09   yes  higher
+  oos_c           0.0507    0.1273     -0.0669   1.86e-09   5.59e-09   yes   lower
+  q               0.2683    0.2918     -0.0152   2.55e-05   2.55e-05   yes     n/a
+
+
+Total runtime: 368.1s
